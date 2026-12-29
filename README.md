@@ -1,7 +1,7 @@
 # Lukas Soigneux
 
 > **Software Engineering Student at Epitech Nice**  
-> Focus: *SRE, Platform Engineering & Infrastructure Automation*
+> Focus: *SRE, DevOps*
 
 ---
 
